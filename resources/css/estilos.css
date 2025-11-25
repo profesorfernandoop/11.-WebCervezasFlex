@@ -1,0 +1,211 @@
+:root{
+  --bgazulmenu:#121867;
+  --colormenu:rgb(243, 55, 132);
+  --coloraccesoclientes:red;
+}
+
+/* Estilo para las fuentes en toda la página */
+body {
+  font-family: "Lato", sans-serif;
+  font-weight: bolder;
+}
+
+/* Establecemos el centrado y las dimensiones de los elementos principales */
+.container{
+  max-width: 1000px;
+  width:95%;
+  margin:0px auto;
+}
+/******************************************************************/
+/*                   Cabecera +  menu                             */
+/******************************************************************/
+header{
+  background-color: var(--bgazulmenu);
+  font-size: 1.25em;
+  position: sticky;
+  top: 0px;
+  z-index: 100;
+  display:flex;
+  height: 100px;
+     /* height: 100px;  Puedo fijar aqui el alto o en los nav*/
+}
+
+.nav-menu,.nav-acceso-clientes{
+  display:flex;
+  align-items: center;
+}
+.nav-menu{
+  flex:3;
+}
+.nav-acceso-clientes{
+  flex:2;
+}
+ul.menu{
+  flex:1; /* para que coja todo el ancho del contenedor padre y atienda al justify-content */
+  display:flex;
+  justify-content: space-around;
+  list-style: none;
+  padding:0;
+  margin:1em;
+}
+
+ul.acceso-clientes{
+  flex:1;
+  display:flex;
+  justify-content: center;
+  list-style: none;
+  padding:0;
+}
+
+ul.menu li, ul.acceso-clientes li{
+  padding: 0 0.5em;
+
+}
+ul.menu li a, ul.acceso-clientes li a{
+  text-decoration: none;
+}
+ul.menu li a{
+  color: var(--colormenu);
+}
+ul.acceso-clientes li a{
+  color: var(--coloraccesoclientes);
+  line-height: 1.75em;
+  background-color: white;
+  padding: 10px;
+}
+ul.acceso-clientes li a:hover{
+  color:white;
+  background-color: red;
+  outline-color: #ffffff;
+  outline-width: 1px;
+  outline-style: solid;
+}
+
+
+
+/***********************************************************************/
+/*                      Seccion publicidad compra                         */
+/**************************************************************************/
+
+.botellas-comprar{
+  position:relative;
+  text-align:center;
+}
+.botellas-comprar img {
+  opacity: 0.7;
+  width: 100%;
+}
+/* Call for action para Comprar */
+.divcompra {
+  background-color: var(--bgazulmenu);
+  border-radius: 20px;
+  color: var(--colormenu);
+  position: absolute;
+  right: 10%;
+  top: 30%;
+  text-align: center;
+
+}
+.divcompra div{
+  font-size:1.25rem;
+}
+.divcompra a {
+  background-color: var(--colormenu);
+  border-radius: 10px;
+  color: white;
+  padding: 10px;
+  text-decoration: none;
+}
+/***********************************************************************/
+/*                      Seccion cards                                  */
+/**************************************************************************/
+.cards{
+  background-color: antiquewhite;
+  display:flex;
+  height: 450px;
+  justify-content: center;
+  align-items: center;
+}
+/* Estilos para la zona de las cards con flex */
+.card{
+  display:flex;
+  flex:1;
+  flex-direction: column;
+  align-items: center;
+  background-color: lightcyan;
+}
+.card img{
+  width: 70%;
+  padding:5px;
+}
+/**************************************************************************/
+/*                  BOTELLA- Parrafo Primera letra mas grande             */
+/**************************************************************************/
+.bottle {
+  display:flex;
+}
+.bottle-img {
+  flex:1;
+  text-align:center;
+}
+.bottle-text{
+  flex:2;
+  display:flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: justify;
+}
+/* Mostrarmos la primera letra con un borde diferente */
+.bottle-text p::first-letter {
+  border-right: 1px solid var(--bgazulmenu);
+  border-bottom: 1px solid var(--bgazulmenu);
+  color: var(--colormenu);
+  font-size: 2em;
+  font-weight: bolder;
+  margin-right: 10px;
+  padding-right: 10px;
+}
+/**************************************************************************/
+/*          SECCION: GALERIA DE IMÁGENES                                  */
+/**************************************************************************/
+.gallery {
+  display:flex;
+  flex-wrap: wrap;
+}
+.gallery div {
+  flex:20%;
+}
+
+.gallery div img {
+  width:100%;
+  max-width:100%;
+}
+/* Estilos para el pie de página con flex */
+footer {
+  background-color: var(--bgazulmenu);
+  color: var(--colormenu);
+  font-weight: bolder;
+  font-size: 0.9rem;
+  display:flex;
+  align-items: center;
+}
+footer address {
+  flex:1;
+}
+footer section.copyright {
+  flex:3;
+}
+footer section.redessociales {
+  flex:1; 
+  display: flex;
+  justify-content: space-evenly;
+}
+footer section.redessociales div {
+   flex:0 25%;
+}
+footer section.redessociales div img {
+  width:100%;
+  max-width: 100%;
+}
+
+

@@ -1,0 +1,51 @@
+:root{
+  --bgazulmenu:#121867;
+  --colormenu:rgb(243, 55, 132);
+  --coloraccesoclientes:red;
+}
+
+/* Estilo para las fuentes en toda la página */
+body {
+  font-family: "Lato", sans-serif;
+  font-weight: bolder;
+}
+
+/* Establecemos el centrado y las dimensiones de los elementos principales */
+.container{
+  max-width: 1000px;
+  width:95%;
+  margin:0px auto;
+}
+/******************************************************************/
+/*                   Cabecera +  menu                             */
+/******************************************************************/
+header{
+  background-color: var(--bgazulmenu);
+  font-size: 1.25em;
+   display:flex;
+   align-items: center;
+     /* height: 100px;  Puedo fijar aqui el alto o en los nav*/
+   height: 100px;
+}
+
+.menu{
+  flex:3;
+  background-color: aquamarine;
+  display:flex;
+  justify-content: space-around;
+}
+.acceso-clientes{
+  background-color: chocolate;
+  flex:2;
+  display:flex;
+  justify-content: center;
+  
+}
+li{
+  padding:0 0.5em;
+}
+ul{
+  list-style: none;
+  padding:0;
+}
+
