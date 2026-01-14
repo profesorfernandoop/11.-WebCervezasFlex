@@ -14,7 +14,7 @@ body {
 .container{
   max-width: 1000px;
   width:95%;
-  margin:0px auto;
+  margin:0 auto;
 }
 /******************************************************************/
 /*                   Cabecera +  menu                             */
@@ -26,41 +26,38 @@ header{
   top: 0px;
   z-index: 100;
   display:flex;
+  align-items: center;
   height: 100px;
      /* height: 100px;  Puedo fijar aqui el alto o en los nav*/
 }
 
-.nav-menu,.nav-acceso-clientes{
+/* .nav-menu,.nav-acceso-clientes{
   display:flex;
   align-items: center;
-}
+} */
 .nav-menu{
   flex:3;
 }
 .nav-acceso-clientes{
   flex:2;
+
 }
 ul.menu{
-  flex:1; /* para que coja todo el ancho del contenedor padre y atienda al justify-content */
+/* para que coja todo el ancho del contenedor padre y atienda al justify-content */
   display:flex;
-  justify-content: space-around;
+  justify-content: space-evenly; 
   list-style: none;
-  padding:0;
-  margin:1em;
+  gap:0.5em;
 }
 
 ul.acceso-clientes{
   flex:1;
   display:flex;
-  justify-content: center;
+  justify-content: start;
   list-style: none;
-  padding:0;
+  gap:0.5em;
 }
 
-ul.menu li, ul.acceso-clientes li{
-  padding: 0 0.5em;
-
-}
 ul.menu li a, ul.acceso-clientes li a{
   text-decoration: none;
 }
@@ -69,7 +66,6 @@ ul.menu li a{
 }
 ul.acceso-clientes li a{
   color: var(--coloraccesoclientes);
-  line-height: 1.75em;
   background-color: white;
   padding: 10px;
 }
